@@ -1,0 +1,3 @@
+Please replace this file with your lawyer.png image.
+The image should be saved as "lawyer.png" in this directory:
+/Users/ayushbhandari/medi/client/public/lawyer.png

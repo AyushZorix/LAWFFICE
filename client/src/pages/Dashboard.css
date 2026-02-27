@@ -1,0 +1,810 @@
+/* Dashboard Container */
+.dashboard-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #F8F9FB;
+  min-height: 100vh;
+}
+
+/* Top Bar */
+.dashboard-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1F2937;
+  margin: 0;
+}
+
+.topbar-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.btn-primary-dash {
+  background: #0D9488;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-primary-dash:hover {
+  background: #0F766E;
+  transform: translateY(-1px);
+}
+
+.btn-text {
+  background: transparent;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #6B7280;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-text:hover {
+  background: #F3F4F6;
+  color: #1F2937;
+}
+
+/* Urgent Alert Banner - TOP PRIORITY */
+.urgent-alert-banner {
+  background: linear-gradient(135deg, #FEE2E2 0%, #FECACA 100%);
+  border: 2px solid #EF4444;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 16px rgba(239, 68, 68, 0.2);
+}
+
+.urgent-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.urgent-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.urgent-icon {
+  font-size: 24px;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.1); }
+}
+
+.urgent-title h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #991B1B;
+  margin: 0;
+}
+
+.urgent-count {
+  background: #DC2626;
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.urgent-cases-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.urgent-case-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  text-decoration: none;
+  border-left: 4px solid #EF4444;
+  transition: all 0.2s;
+}
+
+.urgent-case-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(239, 68, 68, 0.2);
+}
+
+.urgent-case-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.urgent-case-number {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6B7280;
+  text-transform: uppercase;
+}
+
+.urgent-badge {
+  background: #DC2626;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.urgent-case-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 8px;
+}
+
+.urgent-case-client {
+  font-size: 14px;
+  color: #6B7280;
+  margin-bottom: 12px;
+}
+
+.urgent-case-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+}
+
+.prep-indicator {
+  background: #FEF3C7;
+  color: #92400E;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.hearing-date {
+  color: #6B7280;
+  font-weight: 500;
+}
+
+/* Dashboard Grid Layout */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 24px;
+  align-items: start;
+}
+
+.dashboard-main-content {
+  min-width: 0;
+}
+
+.dashboard-sidebar {
+  position: sticky;
+  top: 24px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1F2937;
+  margin: 0;
+}
+
+/* Compact Calendar Widget */
+.hearings-calendar-compact {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  border: 2px solid #0D9488;
+  box-shadow: 0 4px 16px rgba(13, 148, 136, 0.15);
+  width: 100%;
+}
+
+.calendar-header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #0D9488;
+}
+
+.hearings-calendar-compact .calendar-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0D9488;
+  margin: 0;
+  flex: 1;
+  text-align: center;
+}
+
+.calendar-nav-btn {
+  background: #F0FDFA;
+  border: 1px solid #0D9488;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #0D9488;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 700;
+  min-width: 36px;
+}
+
+.calendar-nav-btn:hover {
+  background: #0D9488;
+  color: white;
+  transform: scale(1.05);
+}
+
+.btn-today {
+  background: #0D9488;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 11px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 600;
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.btn-today:hover {
+  background: #0F766E;
+  transform: translateY(-1px);
+}
+
+.hearings-calendar-compact .calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.hearings-calendar-compact .calendar-weekday {
+  text-align: center;
+  font-size: 11px;
+  font-weight: 600;
+  color: #6B7280;
+  padding: 8px 4px;
+  text-transform: uppercase;
+}
+
+.hearings-calendar-compact .calendar-body {
+  margin-bottom: 16px;
+}
+
+.hearings-calendar-compact .calendar-week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.hearings-calendar-compact .calendar-day {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: #F9FAFB;
+  border: 1px solid #E5E7EB;
+  position: relative;
+  min-height: 45px;
+}
+
+.hearings-calendar-compact .calendar-day.empty {
+  background: transparent;
+  border: none;
+  cursor: default;
+}
+
+.hearings-calendar-compact .calendar-day.today {
+  background: #0D9488;
+  color: white;
+  font-weight: 700;
+  border-color: #0D9488;
+  box-shadow: 0 2px 8px rgba(13, 148, 136, 0.3);
+}
+
+.hearings-calendar-compact .calendar-day.has-hearing {
+  background: #FEE2E2;
+  border: 2px solid #EF4444;
+  color: #991B1B;
+  font-weight: 700;
+}
+
+.hearings-calendar-compact .calendar-day.has-hearing::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 5px;
+  height: 5px;
+  background: #EF4444;
+  border-radius: 50%;
+}
+
+.hearings-calendar-compact .calendar-day.today.has-hearing {
+  background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);
+  border-color: #DC2626;
+  color: white;
+}
+
+.hearings-calendar-compact .calendar-day.today.has-hearing::after {
+  background: white;
+}
+
+.hearings-calendar-compact .calendar-day:not(.empty):hover {
+  transform: scale(1.1);
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.hearings-calendar-compact .calendar-day.has-hearing:hover .hearing-tooltip {
+  display: block;
+}
+
+/* Hearing Tooltip */
+.hearing-tooltip {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 12px;
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  min-width: 240px;
+  max-width: 280px;
+  border: 2px solid #EF4444;
+}
+
+.hearing-tooltip::before {
+  content: '';
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 8px solid transparent;
+  border-bottom-color: #EF4444;
+}
+
+.tooltip-hearing {
+  padding: 10px 0;
+  border-bottom: 1px solid #F3F4F6;
+}
+
+.tooltip-hearing:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.tooltip-hearing:first-child {
+  padding-top: 0;
+}
+
+.tooltip-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 6px;
+}
+
+.tooltip-client {
+  font-size: 13px;
+  color: #6B7280;
+  margin-bottom: 4px;
+}
+
+.tooltip-court {
+  font-size: 12px;
+  color: #9CA3AF;
+  margin-bottom: 6px;
+}
+
+.tooltip-prep {
+  font-size: 12px;
+  font-weight: 600;
+  color: #0D9488;
+  background: #D1FAE5;
+  padding: 4px 8px;
+  border-radius: 6px;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.tooltip-add-btn {
+  background: #0D9488;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.tooltip-add-btn:hover {
+  background: #0F766E;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(13, 148, 136, 0.3);
+}
+
+.hearings-calendar-compact .calendar-legend {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #E5E7EB;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: #6B7280;
+  font-weight: 500;
+}
+
+.legend-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+.legend-dot.hearing {
+  background: #EF4444;
+  border: 2px solid #DC2626;
+}
+
+.legend-dot.today {
+  background: #0D9488;
+  border: 2px solid #0F766E;
+}
+
+/* Calendar Actions */
+.calendar-actions {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #E5E7EB;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn-calendar-action {
+  background: #0D9488;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 600;
+  text-align: center;
+  width: 100%;
+}
+
+.btn-calendar-action:hover {
+  background: #0F766E;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.3);
+}
+
+.btn-calendar-action.secondary {
+  background: white;
+  border: 2px solid #0D9488;
+  color: #0D9488;
+}
+
+.btn-calendar-action.secondary:hover {
+  background: #F0FDFA;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.15);
+}
+
+/* Quick Stats Grid */
+.quick-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.quick-stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s;
+}
+
+.quick-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.quick-stat-card.primary { border-left: 4px solid #0D9488; }
+.quick-stat-card.success { border-left: 4px solid #10B981; }
+.quick-stat-card.info { border-left: 4px solid #3B82F6; }
+.quick-stat-card.warning { border-left: 4px solid #F59E0B; }
+
+.quick-stat-icon {
+  font-size: 32px;
+  background: #F0FDFA;
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quick-stat-content {
+  flex: 1;
+}
+
+.quick-stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 4px;
+}
+
+.quick-stat-label {
+  font-size: 13px;
+  color: #6B7280;
+  font-weight: 500;
+}
+
+/* Recent Activity Section */
+.activity-main-section {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.recent-cases-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.recent-case-card {
+  background: #F9FAFB;
+  border-radius: 12px;
+  padding: 16px;
+  text-decoration: none;
+  border-left: 4px solid #0D9488;
+  transition: all 0.2s;
+}
+
+.recent-case-card:hover {
+  background: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.case-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.case-number {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6B7280;
+  text-transform: uppercase;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status-open {
+  background: #DBEAFE;
+  color: #1E40AF;
+}
+
+.status-in-progress {
+  background: #D1FAE5;
+  color: #065F46;
+}
+
+.status-pending {
+  background: #FEF3C7;
+  color: #92400E;
+}
+
+.status-closed {
+  background: #E5E7EB;
+  color: #374151;
+}
+
+.case-card-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 8px;
+}
+
+.case-card-client {
+  font-size: 14px;
+  color: #6B7280;
+  margin-bottom: 12px;
+}
+
+.case-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+}
+
+.case-type {
+  color: #6B7280;
+}
+
+.case-prep {
+  background: #0D9488;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* Health Distribution Section */
+.health-distribution-section {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.health-chart-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Loading State */
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  font-size: 16px;
+  color: #6B7280;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr 320px;
+    gap: 20px;
+  }
+  
+  .dashboard-sidebar {
+    top: 20px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .dashboard-sidebar {
+    position: static;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+  
+  .recent-cases-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+  
+  .hearings-calendar-compact {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 16px;
+  }
+
+  .dashboard-topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .quick-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .urgent-cases-grid,
+  .recent-cases-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  
+  .hearings-calendar-compact {
+    max-width: 100%;
+    padding: 16px;
+  }
+  
+  .hearings-calendar-compact .calendar-day {
+    font-size: 12px;
+    min-height: 38px;
+  }
+  
+  .hearing-tooltip {
+    left: auto;
+    right: 0;
+    transform: none;
+    max-width: 220px;
+  }
+}

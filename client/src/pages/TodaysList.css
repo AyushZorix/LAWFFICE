@@ -1,0 +1,207 @@
+.todays-list {
+  padding: 30px 20px;
+}
+
+.todays-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.todays-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--dark-color);
+  margin-bottom: 8px;
+}
+
+.todays-date {
+  color: var(--text-color);
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.progress-info {
+  margin-top: 10px;
+}
+
+.progress-info span {
+  font-size: 14px;
+  color: var(--text-color);
+  font-weight: 500;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.progress-bar {
+  width: 300px;
+  height: 8px;
+  background-color: var(--border-color);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: var(--secondary-color);
+  transition: width 0.3s ease;
+}
+
+.priority-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.priority-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+}
+
+.priority-card:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.priority-card.completed {
+  opacity: 0.6;
+  background-color: var(--light-color);
+}
+
+.priority-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.priority-checkbox {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.priority-indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.priority-indicator.priority-high {
+  background-color: var(--danger-color);
+}
+
+.priority-indicator.priority-medium {
+  background-color: var(--warning-color);
+}
+
+.priority-indicator.priority-low {
+  background-color: var(--secondary-color);
+}
+
+.priority-info {
+  flex: 1;
+}
+
+.priority-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--dark-color);
+  text-decoration: none;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.priority-title:hover {
+  color: var(--primary-color);
+}
+
+.priority-title.strikethrough {
+  text-decoration: line-through;
+}
+
+.priority-meta {
+  font-size: 13px;
+  color: var(--text-color);
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.priority-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge-high {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.badge-medium {
+  background-color: #fff8e1;
+  color: #f57c00;
+}
+
+.badge-low {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.btn-icon {
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: var(--text-color);
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.btn-icon:hover {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .todays-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .progress-bar {
+    width: 100%;
+  }
+
+  .priority-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .priority-left {
+    width: 100%;
+  }
+
+  .priority-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
